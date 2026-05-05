@@ -98,7 +98,7 @@ This project was built as part of my internship at **CodeAlpha**.
 ## 👤 Author
 
 **Your Name**  
-[GitHub](https://github.com/YOUR_USERNAME) • [LinkedIn](https://linkedin.com/in/YOUR_USERNAME)
+[GitHub](https://github.com/rajamanraj0000-pixel) • [LinkedIn](https://www.linkedin.com/in/aman-raj-7a043a377/)
 
 ---
 
