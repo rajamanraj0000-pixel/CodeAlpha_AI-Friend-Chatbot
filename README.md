@@ -97,7 +97,7 @@ This project was built as part of my internship at **CodeAlpha**.
 
 ## 👤 Author
 
-**Your Name**  
+Aman Raj  
 [GitHub](https://github.com/rajamanraj0000-pixel) • [LinkedIn](https://www.linkedin.com/in/aman-raj-7a043a377/)
 
 ---
